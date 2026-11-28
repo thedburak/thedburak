@@ -1,7 +1,6 @@
 # Hi, I'm Burak 👋
 
-🎮 Software Engineering student & aspiring game developer  
-🛠️ Currently learning **Unity** and **C#**  
+🎮 Software Engineering student & aspiring game developer    
 🎯 Goal: creating games that players around the world enjoy
 
 ## 🌱 Currently Learning
