@@ -12,7 +12,7 @@
 ## 🚀 Projects
 | Project | Description |
 |---|---|
-| [**PY-PROJECTS**](https://github.com/thedburak/PY-PROJECTS) | My Python journey, from fundamentals to my first AI projects *(in progress)* |
+| [**Python-Fundamentals**](https://github.com/thedburak/Python-Fundamentals) | Python notes and hands-on projects, the foundation for my AI work *(in progress)* |
 
 **Earlier work:** [Neon Arena](https://github.com/thedburak/Neon-Arena) (Unity game) · [Other Languages](https://github.com/thedburak/other-languages) (C++ & Java learning projects)
 
