@@ -9,14 +9,6 @@
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 
-## 🗺️ Roadmap
-- [x] Python fundamentals
-- [ ] Python projects: number guessing game, to-do app, weather app
-- [ ] Backend: FastAPI, SQL, Docker
-- [ ] LLM APIs & prompt engineering
-- [ ] RAG & AI agents
-- [ ] ML fundamentals
-
 ## 🚀 Projects
 | Project | Description |
 |---|---|
