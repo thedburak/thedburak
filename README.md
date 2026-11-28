@@ -1,20 +1,19 @@
 # Hi, I'm Burak 👋
 
-💻 Software Engineering Student  
-🔐 Focused on Web Application Security  
-🎯 Goal: Red Team Operator
+🎮 Software Engineering student & aspiring game developer  
+🛠️ Currently learning **Unity** and **C#**  
+🎯 Goal: creating games that players around the world enjoy
 
-### 🛠️ Currently Learning
-- Web Security (OWASP Top 10)
-- Linux & Networking
-- Python for security tooling
+## 🧰 Tech Stack
+![Unity](https://img.shields.io/badge/Unity-000000?style=flat&logo=unity&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-512BD4?style=flat&logo=dotnet&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=cplusplus&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 
-### 🧪 Practicing On
-PortSwigger Web Security Academy • TryHackMe • Hack The Box
+## 🕹️ Projects
+Coming soon...
 
-### 💬 Languages
-C++ • Java • Python
-
-### 📫 Connect
+## 📫 Contact
 [LinkedIn](https://www.linkedin.com/in/burak-demirbas/)
-> All security testing is done in authorized lab environments only.
